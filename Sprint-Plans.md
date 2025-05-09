@@ -28,4 +28,5 @@ Sprint Goal:
 * Finalize the project for presentation 
 
 ## Deliverables
-*
+* Bug fixes and improvements
+* Final merged version of the project
