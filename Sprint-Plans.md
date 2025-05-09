@@ -17,7 +17,7 @@ Sprint Goal: Create the foundation of the project through planning and wireframi
 * GitHub repository set up 
 
 # Sprint 2 Plan
-Sprint Goal:
+Sprint Goal: Develop a functional prototype and validate it through testing.
 ## Tasks
 * Start building an interactive prototype with functionality 
 * Research on the database and AI (Firebase and Ollama) 
