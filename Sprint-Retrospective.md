@@ -1,12 +1,14 @@
-# Sprint Retrospective
+# # Sprint Retrospective
 
 ## Sprint 1
 
-* Sucessfully create wireframes
-* Sucessfully set up the routing
+### Areas of Successes
+* Successfully set up the backend structure in GitHub
+* Completed initial wireframes
+* Successfully implemented basic routing
 
-Improvement:
-* Have a consistent design of the wireframe for all pages
+### Areas for Improvements:
+* Ensure a consistent design across all wireframe pages
 
 
 
