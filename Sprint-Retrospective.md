@@ -10,6 +10,12 @@
 ### Areas for Improvements:
 * Ensure a consistent design across all wireframe pages
 
-
-
 ## Sprint 2
+
+### Areas of Successes
+* Successfully built an interactive prototype
+* Integrated Firebase and Ollama (AI) into the project
+* Fixed conflicts and merged all branches into the main branch
+
+### Areas for Improvements:
+* More detailed documentation on each member's tasks and responsibilities
