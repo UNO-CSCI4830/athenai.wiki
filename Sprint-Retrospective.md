@@ -3,8 +3,9 @@
 ## Sprint 1
 
 ### Areas of Successes
+* Effective use of consistent communication via Discord
 * Successfully set up the backend structure in GitHub
-* Completed initial wireframes
+* Completed initial wireframes and UI development
 * Successfully implemented basic routing
 
 ### Areas for Improvements:
@@ -19,3 +20,4 @@
 
 ### Areas for Improvements:
 * More detailed documentation on each member's tasks and responsibilities
+* AI and firebase research and implementation should have begun earlier for a smooth integration
