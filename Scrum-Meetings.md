@@ -8,6 +8,7 @@ Attendees:
 * Gregory Treinen
 * Fredy Kadjo Gnambi
 * Mitch Krupa
+
 Everyone attended the meeting for the following dates
 
 **Week 1 (Feb 28 – Mar 6)**
