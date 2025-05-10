@@ -1,5 +1,5 @@
 # Sprint 1 Plan
-Sprint Duration: February 21 - April 1
+Sprint Duration: February 21 - April 4
 
 Sprint Goal: Create the foundation of the project through planning and wireframing
 
@@ -19,7 +19,7 @@ Sprint Goal: Create the foundation of the project through planning and wireframi
 * GitHub repository set up 
 
 # Sprint 2 Plan
-Sprint Duration: April 1 - May 7
+Sprint Duration: April 4 - May 7
 
 Sprint Goal: Develop a functional prototype and validate it through testing.
 ## Tasks
