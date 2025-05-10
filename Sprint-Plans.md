@@ -9,7 +9,7 @@ Sprint Goal: Create the foundation of the project through planning and wireframi
 * Make low-fi wireframes (using Figma or hand drawn) 
 * Set up version control and GitHub repository structure 
 * Using the created low-fi wireframes, create initial wireframes for major pages 
-* Create the logo for the AthenAI 
+* Create the logo for the AthenAI application
 * Create Header and Footer section for the overall project 
 * Implement basic routing and layout 
 
