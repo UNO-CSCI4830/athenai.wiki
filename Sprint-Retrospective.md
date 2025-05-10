@@ -1,4 +1,4 @@
-# # Sprint Retrospective
+# Sprint Retrospective
 
 ## Sprint 1
 
