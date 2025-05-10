@@ -1,4 +1,5 @@
 Meeting Time: Every Friday at 5:00 p.m
+
 Attendees: 
 * Blake Britton
 * Justin Bartels
