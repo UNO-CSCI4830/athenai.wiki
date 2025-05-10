@@ -1,3 +1,14 @@
+Meeting Time: Every Friday at 5:00 p.m
+Attendees: 
+* Blake Britton
+* Justin Bartels
+* Bennett Schliesser
+* Moe Oo
+* Gregory Treinen
+* Fredy Kadjo Gnambi
+* Mitch Krupa
+Everyone attended the meeting for the following dates
+
 **Week 1 (Feb 28 – Mar 6)**
 
 **Meeting Dates:** Feb 28
