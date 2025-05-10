@@ -11,7 +11,7 @@ Sprint Goal: Create the foundation of the project through planning and wireframi
 * Using the created low-fi wireframes, create initial wireframes for major pages 
 * Create the logo for the AthenAI 
 * Create Header and Footer section for the overall project 
-* Implement basic navigation and layout 
+* Implement basic routing and layout 
 
 ## Deliverables
 * Team role assignments
