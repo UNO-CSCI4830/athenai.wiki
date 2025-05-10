@@ -20,4 +20,4 @@
 
 ### Areas for Improvements:
 * More detailed documentation on each member's tasks and responsibilities
-* AI and firebase research and implementation should have begun earlier for a smooth integration
+* AI, firebase research and implementation should have begun earlier for a smooth integration
