@@ -1,7 +1,7 @@
 # Sprint 1 Plan
 Sprint Duration: February 21 - April 4
 
-Sprint Goal: Create the foundation of the project through planning and wireframing
+Sprint Goal: Create the foundation of the project through planning and wireframing.
 
 ## Tasks
 * Define project goals 
